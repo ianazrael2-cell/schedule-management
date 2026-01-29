@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1769584989798,
+      "tag": "0000_lush_venom",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1769585881356,
+      "tag": "0001_youthful_komodo",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1769672870368,
+      "tag": "0002_real_starjammers",
+      "breakpoints": true
+    }
+  ]
+}
